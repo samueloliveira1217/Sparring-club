@@ -1,11 +1,12 @@
 <!DOCTYPE HTML>
-<html lamg="en-pt-br">
+<html lamg="pt-br">
 <head>
           <meta charset="utf-8">
           <title>página inicial</title>
 		  <link rel= "stylesheet" type="text/css" href="style.css">
 </head>
 <body>
+  <body onload="boasVindas()"></body>
 <header>artes marciais & esportes de combates</header>
 <h1 class="titulo-logo"> SPARRING CLUB </h1>
 <hr>
@@ -14,7 +15,6 @@
   <li><a href="sitesamuel.html" target="_blank">Página inicial</a></li>
   <li><a href="CONTATOS.HTML">Contatos</a></li>
   <li><a href="regras.html">regras de mma </a></li>
-  <li><button onclick="alternarModo()" id="btn-tema">Modo Escuro</button></li>
 </ul>
 </nav>
 <hr>
@@ -24,7 +24,7 @@ Neste espaço, você poderá assistir a treinos e combates, aprofundar seus conh
 </p>
 
 <section>
-<img src="pginicial.jpg" width="600" height-="200">
+<img src="pginicial.jpg" width="600" height="200">
 </section>
 
 <section>
@@ -33,19 +33,8 @@ controls>
 </section>
 <footer>desde 2026</footer>
 <script>
-    function alternarModo() {
-        const corpo = document.body;
-        const botao = document.getElementById("btn-tema");
-
-        if (corpo.style.backgroundColor === "rgb(18, 18, 18)") {
-            corpo.style.backgroundColor = "#ffffff";
-            corpo.style.color = "#000000";
-            botao.innerText = "Modo Escuro";
-        } else {
-            corpo.style.backgroundColor = "#121212";
-            corpo.style.color = "#ffffff";
-            botao.innerText = "Modo Claro";
-        }
+    function boasVindas() {
+        alert("Bem-vindo ao Sparring Club, o lugar perfeito para amantes das lutas");
     }
 </script>
 </body>
